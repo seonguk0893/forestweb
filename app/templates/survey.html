@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>맞춤형 여행 설문</title>
+    <link rel="icon" href="static/images/favicon.ico" />
+    <link rel="stylesheet" href="static/css/survey.css" />
+  </head>
+  <body>
+    <button class="home-button" onclick="location.href='/'">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="30"
+        height="30"
+        fill="currentColor"
+        viewBox="0 0 576 512"
+      >
+        <path
+          d="M280.37 148.26L96 300.11V464a16 16 0 0016 16l112-.3a16 16 0 0016-15.7V368a16 16 0 0116-16h64a16 16 0 0116 16v111.9a16 16 0 0016 16.1l112 .3a16 16 0 0016-16V300L295.67 148.26a12.19 12.19 0 00-15.3 0zM573.32 268.35L512 218.54V44a12 12 0 00-12-12h-56a12 12 0 00-12 12v72.61L318.47 43a48 48 0 00-60.94 0L2.61 268.35a12 12 0 00-1.6 17l25.5 31a12 12 0 0017 1.6L64 293.45V464a48 48 0 0048 48h368a48 48 0 0048-48V293.45l20.5 25.53a12 12 0 0017-1.6l25.5-31a12 12 0 00-1.68-17z"
+        />
+      </svg>
+    </button>
+
+    <div class="survey-container">
+      <h1>🌿 나에게 맞는 리솜 시설을 추천받아보세요</h1>
+
+      <form id="survey-form">
+        <label>누구와 함께 하나요?</label>
+        <div class="option-group image-group" id="family-group">
+          <button type="button" data-value="혼자">
+            <img src="static/images/solo.png" />
+            <span>혼자</span>
+          </button>
+          <button type="button" data-value="커플">
+            <img src="static/images/couple.png" />
+            <span>커플</span>
+          </button>
+          <button type="button" data-value="가족">
+            <img src="static/images/family.png" />
+            <span>가족</span>
+          </button>
+          <button type="button" data-value="친구">
+            <img src="static/images/friends.png" />
+            <span>친구</span>
+          </button>
+        </div>
+
+        <label>이번 여행의 목적은?</label>
+        <div class="option-group image-group" id="purpose-group">
+          <button type="button" data-value="휴양">
+            <img src="static/images/purpose_rest.png" />
+            <span>휴양</span>
+          </button>
+          <button type="button" data-value="액티비티">
+            <img src="static/images/purpose_activity.png" />
+            <span>액티비티</span>
+          </button>
+          <button type="button" data-value="식도락">
+            <img src="static/images/purpose_food.png" />
+            <span>식도락</span>
+          </button>
+          <button type="button" data-value="기념일">
+            <img src="static/images/purpose_special.png" />
+            <span>기념일</span>
+          </button>
+        </div>
+
+        <button type="submit">결과 보기</button>
+      </form>
+    </div>
+
+    <div id="loading-overlay" style="display: none">
+      <div class="loading-box">
+        <p>맞춤형으로 시설을 추천해드리겠습니다. 잠시만 기다려주세요...</p>
+        <div class="spinner"></div>
+      </div>
+    </div>
+
+    <script src="static/js/survey.js"></script>
+  </body>
+</html>

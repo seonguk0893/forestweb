@@ -1,0 +1,181 @@
+@font-face {
+  font-family: "MaplestoryOTFBold";
+  src: url("https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/MaplestoryOTFBold.woff")
+    format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  text-align: center;
+  background-color: #fff6f0;
+  margin: 0;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.home-button {
+  position: absolute;
+  top: 3%;
+  right: 3%;
+  background-color: #f4b183;
+  color: #fff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-family: "MaplestoryOTFBold";
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 3;
+  font-weight: 700;
+}
+
+.home-button:hover {
+  background-color: #e89d5b;
+  transform: scale(1.05);
+}
+
+.hidden {
+  display: none !important;
+}
+
+#start-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+#start-popup {
+  background: white;
+  padding: 20px 40px;
+  border-radius: 15px;
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+}
+
+#start-popup h2 {
+  font-family: "MaplestoryOTFBold";
+  font-size: 32px;
+  color: #a0522d;
+}
+
+#start-popup .instruction {
+  font-family: "MaplestoryOTFBold";
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+#start-button {
+  padding: 15px 30px;
+  font-family: "MaplestoryOTFBold";
+  font-size: 32px;
+  background-color: #f4a261;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#start-button:hover {
+  background-color: #e67e22;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1 {
+  font-family: "MaplestoryOTFBold";
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+#timer-bar-container {
+  width: 100%;
+  height: 20px;
+  background-color: #eee;
+  margin: 10px 0;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#timer-bar {
+  height: 100%;
+  width: 100%;
+  background-color: #f4a261;
+  transition: width 1s linear;
+}
+
+#timer-text {
+  min-width: 30px;
+  text-align: right;
+  font-weight: bold;
+  color: #333;
+  font-family: sans-serif;
+}
+
+.game-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+canvas {
+  border: 2px solid #555;
+  cursor: crosshair;
+  background-color: #fff;
+}
+
+#message {
+  font-family: "MaplestoryOTFBold";
+  font-size: 32px;
+  color: #444;
+}
+
+.popup.hidden {
+  display: none;
+}
+
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-content {
+  background-color: #fff;
+  padding: 40px 60px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  font-family: "MaplestoryOTFBold";
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1.5;
+}

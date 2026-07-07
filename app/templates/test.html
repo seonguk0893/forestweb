@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>학생 점수 관리</title>
+
+    <style>
+      body {
+        max-width: 550px;
+        margin: 40px auto;
+        font-family: Arial;
+      }
+      .item {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px;
+        margin-bottom: 8px;
+        background: #eef1f5;
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>학생 점수 입력</h2>
+
+    이름: <input type="text" id="student" /> 점수:
+    <input type="number" id="score" />
+    <button onclick="addStudent()">추가</button>
+
+    <ul id="list"></ul>
+
+    <h3>평균 점수: <span id="avg">0</span> 점</h3>
+
+    <script>
+      let students = [];
+
+      function addStudent() {
+        const name = document.getElementById("student").value;
+        const score = Number(document.getElementById("score").value);
+
+        if (name === "" || score < 0) {
+          alert("이름과 점수를 올바르게 입력하세요!");
+          return;
+        }
+
+        // ① 학생 객체 추가
+        students.push({ name: name, score: score });
+
+        render();
+      }
+
+      function render() {
+        const list = document.getElementById("list");
+        list.innerHTML = "";
+
+        let total = 0;
+
+        students.forEach((stu, index) => {
+          total += stu.score; // ② 점수 누적
+
+          const li = document.createElement("li");
+          li.className = "item";
+
+          li.innerHTML = `
+                <span>${stu.name} - ${stu.score}점</span>
+                <button onclick="deleteStudent(${index})">삭제</button>
+            `;
+
+          // ③ 리스트에 li 추가
+          list.appendChild(li);
+        });
+
+        // ④ 평균 계산 및 표시
+        const avg =
+          students.length > 0 ? (total / students.length).toFixed(1) : 0;
+        document.getElementById("avg").innerText = avg;
+      }
+
+      function deleteStudent(index) {
+        // ⑤ 학생 삭제
+        students.splice(index, 1);
+
+        // ⑥ 다시 렌더링
+        render();
+      }
+    </script>
+  </body>
+</html>

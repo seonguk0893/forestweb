@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>리솜 콘텐츠</title>
+    <link rel="icon" href="static/images/favicon.ico" />
+    <link rel="stylesheet" href="static/css/resom.css" />
+  </head>
+  <body>
+    <button class="home-button" onclick="location.href='/'">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="26"
+        height="26"
+        fill="currentColor"
+        viewBox="0 0 576 512"
+      >
+        <path
+          d="M280.37 148.26L96 300.11V464a16 16 0 0016 16l112-.3a16 16 0 0016-15.7V368a16 16 0 0116-16h64a16 16 0 0116 16v111.9a16 16 0 0016 16.1l112 .3a16 16 0 0016-16V300L295.67 148.26a12.19 12.19 0 00-15.3 0zM573.32 268.35L512 218.54V44a12 12 0 00-12-12h-56a12 12 0 00-12 12v72.61L318.47 43a48 48 0 00-60.94 0L2.61 268.35a12 12 0 00-1.6 17l25.5 31a12 12 0 0017 1.6L64 293.45V464a48 48 0 0048 48h368a48 48 0 0048-48V293.45l20.5 25.53a12 12 0 0017-1.6l25.5-31a12 12 0 00-1.68-17z"
+        />
+      </svg>
+    </button>
+
+    <div class="overlay"></div>
+
+    <div class="resom-container">
+      <div class="category-buttons">
+        <button data-category="vtop_spa">브이탑 스파</button>
+        <button data-category="spa">해브나인 스파</button>
+        <button data-category="onmidang">온미당(찜질방)</button>
+        <button data-category="food">식음시설</button>
+        <button data-category="culture">문화/편의시설</button>
+        <button data-category="rest">무유공간</button>
+        <button data-category="trekking">트레킹코스</button>
+      </div>
+
+      <div class="category-content" id="categoryContent">
+        <h2 style="margin-bottom: 0">오감형 웰니스 라이프 리조트, Resom</h2>
+        <img src="static/images/resom.jpg" />
+      </div>
+    </div>
+
+    <script src="static/js/resom.js"></script>
+  </body>
+</html>

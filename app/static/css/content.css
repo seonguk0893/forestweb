@@ -1,0 +1,182 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Noto Sans KR", sans-serif;
+  background-image: url("../images/resom.jpg");
+  background-size: cover !important; /* 꼭 cover 유지 */
+  background-position: center center !important; /* 가운데 고정 */
+  background-repeat: no-repeat !important; /* 반복 안됨 */
+  color: #fff;
+  overflow: hidden;
+}
+
+.home-button {
+  position: absolute;
+  top: 40px;
+  left: 30px;
+  background: rgba(255, 255, 255, 0.15); /* 기본부터 반투명 배경 */
+  color: #ffffff;
+  border: none; /* 테두리 제거 */
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  z-index: 3;
+}
+/* hover 시 조금 더 강조 */
+.home-button:hover {
+  background: rgba(255, 255, 255, 0.3); /* 더 밝아짐 */
+  transform: scale(1.08); /* 살짝 더 커짐 */
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 25, 10, 0.65);
+  z-index: 0;
+}
+
+.result-container {
+  position: relative;
+  background-color: rgba(87, 85, 83, 0.85); /* 컨테이너 어두운 톤 */
+  width: 95%;
+  margin: 35px auto;
+  padding: 40px 20px 35px 0;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+  z-index: 1;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #ee7500; /* 주색 포인트 */
+}
+
+.user-info {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #ffffff; /* 중간 톤 텍스트 */
+}
+
+.content-section {
+  margin-bottom: 50px;
+  margin-left: 20px;
+}
+
+.content-section h2 {
+  font-size: 2.5rem;
+  color: #ee7500; /* 주색 포인트 */
+  border-bottom: 5px solid #ee7500;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.content-section ul {
+  list-style-type: disc;
+  margin-left: 40px;
+  font-size: 1.8rem;
+  line-height: 2.8rem;
+  font-weight: 500;
+  color: #ee7500;
+}
+
+.content-section ul li {
+  margin-bottom: 15px;
+  transition: all 0.2s ease;
+}
+
+.content-section ul li:hover {
+  transform: scale(1.05);
+}
+
+#recommendation-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* 가로 가운데 정렬 */
+  align-items: stretch; /* 세로 정렬 */
+  text-align: center;
+  gap: 20px;
+  list-style: none;
+  padding: 10px 0 0 0;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.recommend-item {
+  width: 200px;
+  height: 220px;
+  text-align: center;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  background-color: #fff;
+}
+
+.recommend-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.recommend-item span {
+  display: block;
+  padding: 8px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+#detail-btn {
+  display: block;
+  margin: 30px auto 0; /* 리스트 아래 중앙 정렬 */
+  padding: 12px 30px;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #fff; /* 글자 흰색 */
+  background-color: #ee7500; /* 호반 주황색 */
+  border: 2px solid #ee7500;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#detail-btn:hover {
+  transform: scale(1.05);
+}
+
+#detail-btn:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+  .result-container {
+    width: 95%;
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  .user-info {
+    font-size: 1.4rem;
+  }
+
+  .content-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .content-section ul {
+    font-size: 1.4rem;
+    line-height: 2.2rem;
+  }
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>음성 챗봇 체험</title>
+    <link rel="icon" href="static/images/favicon.ico" />
+    <link rel="stylesheet" href="static/css/voice_kids.css" />
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  </head>
+
+  <body>
+    <div id="top-message">캐릭터를 눌러 AI와 대화를 시작해보세요!</div>
+    <button class="home-button" onclick="location.href='/kids'">HOME</button>
+
+    <div id="chat-container">
+      <button id="voice-input">
+        <img src="static/images/character4.png" alt="음성 입력" />
+      </button>
+      <div id="loading-message">
+        <span id="loading"></span>
+        <div id="load">대답을 생성중입니다.</div>
+      </div>
+    </div>
+    <script src="static/js/voice_kids.js"></script>
+  </body>
+</html>

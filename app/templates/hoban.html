@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>리솜 리조트 소식</title>
+    <link rel="icon" href="static/images/favicon.ico" />
+    <link rel="stylesheet" href="static/css/hoban.css" />
+  </head>
+  <body>
+    <button class="home-button" onclick="location.href='/'">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="30"
+        height="30"
+        fill="currentColor"
+        viewBox="0 0 576 512"
+      >
+        <path
+          d="M280.37 148.26L96 300.11V464a16 16 0 0016 16l112-.3a16 16 0 0016-15.7V368a16 16 0 0116-16h64a16 16 0 0116 16v111.9a16 16 0 0016 16.1l112 .3a16 16 0 0016-16V300L295.67 148.26a12.19 12.19 0 00-15.3 0zM573.32 268.35L512 218.54V44a12 12 0 00-12-12h-56a12 12 0 00-12 12v72.61L318.47 43a48 48 0 00-60.94 0L2.61 268.35a12 12 0 00-1.6 17l25.5 31a12 12 0 0017 1.6L64 293.45V464a48 48 0 0048 48h368a48 48 0 0048-48V293.45l20.5 25.53a12 12 0 0017-1.6l25.5-31a12 12 0 00-1.68-17z"
+        />
+      </svg>
+    </button>
+
+    <div class="overlay"></div>
+
+    <h1>리솜 리조트 소식</h1>
+
+    <div class="news-container">
+      <table class="news-table">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>제목</th>
+          </tr>
+        </thead>
+        <tbody id="news-list"></tbody>
+      </table>
+
+      <div id="pagination" class="pagination mt-4"></div>
+    </div>
+
+    <script src="static/js/hoban.js"></script>
+  </body>
+</html>

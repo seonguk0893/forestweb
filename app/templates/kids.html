@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>키즈 콘텐츠</title>
+    <link rel="icon" href="static/images/favicon.ico" />
+    <link rel="stylesheet" href="static/css/kids.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>
+        <img src="static/images/kids_logo.png" alt="포레스트리솜 키즈" />
+      </h1>
+      <button onclick="location.href='/'">홈으로 이동</button>
+    </div>
+
+    <div class="content-wrapper">
+      <div class="card" onclick="location.href='/voice_kids'">
+        <img src="static/images/image1.png" alt="음성인식" />
+        <div class="card-title">음성인식 체험</div>
+      </div>
+      <div class="card" id="puzzle-card" onclick="location.href='/game1'">
+        <img src="static/images/image2.png" alt="퍼즐맞추기" />
+        <div class="card-title">퍼즐 맞추기</div>
+      </div>
+      <div class="card" onclick="location.href='/game2'">
+        <img src="static/images/image3.png" alt="틀린그림찾기" />
+        <div class="card-title">틀린그림 찾기</div>
+      </div>
+      <div class="card" onclick="location.href='/video'">
+        <img src="static/images/image4.png" alt="영상시청" />
+        <div class="card-title">영상 시청</div>
+      </div>
+    </div>
+
+    <script src="static/js/game1.js"></script>
+  </body>
+</html>

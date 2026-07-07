@@ -1,0 +1,432 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Pretendard Variable", sans-serif;
+  height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("../images/resom.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  color: #2c3e2f;
+  overflow: hidden;
+}
+
+/* 홈 버튼 */
+.home-button {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  background: rgba(255, 255, 255, 0.15); /* 기본부터 반투명 배경 */
+  color: #ffffff;
+  border: none; /* 테두리 제거 */
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  z-index: 3;
+}
+
+/* hover 시 조금 더 강조 */
+.home-button:hover {
+  background: rgba(255, 255, 255, 0.3); /* 더 밝아짐 */
+  transform: scale(1.08); /* 살짝 더 커짐 */
+}
+
+/* 반투명 오버레이 */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 40, 20, 0.55);
+  z-index: 0;
+}
+
+/* 메인 컨테이너 */
+.resom-container {
+  display: flex;
+  flex-direction: column;
+  width: 96vw;
+  height: 94vh;
+  padding: 20px;
+  margin-top: 60px;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+/* 카테고리 버튼 */
+.category-buttons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+  height: 60px;
+}
+.category-buttons button {
+  flex: 1;
+  min-width: 12vw;
+  padding: 14px 0;
+  font-size: 20px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #ff9c3b, #ee7500);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.category-buttons button:hover {
+  filter: brightness(1.15);
+  transform: translateY(-2px);
+}
+.category-buttons button.active {
+  background: #575553;
+}
+
+.category-content {
+  flex: 1 1 auto;
+  height: calc(100% - 70px); /* 버튼 영역 제외한 높이 */
+  background-color: white;
+  padding: 5px 10px 0 10px;
+  border-radius: 12px;
+  overflow-y: auto;
+}
+
+.category-content img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* 서브 버튼 */
+.sub-buttons {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 10;
+  padding: 10px 0;
+  display: flex;
+  gap: 10px;
+}
+.sub-btn {
+  flex: 1;
+  background: #f7f7f7;
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.sub-btn:hover {
+  background: #e8f7f1;
+  border-color: #ff9c3b;
+}
+.sub-btn.active {
+  background: #ff9c3b;
+  color: #fff;
+  border-color: #ff9c3b;
+}
+
+#subContent h3 {
+  font-size: 24px;
+}
+#subContent h4 {
+  font-size: 20px;
+}
+
+/* 존 리스트 */
+.zone-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 12px;
+}
+.zone-card {
+  background: #fdfdfc;
+  border-radius: 12px;
+  padding: 16px;
+  flex: 1 1 calc(50% - 18px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease;
+}
+.zone-card:hover {
+  transform: translateY(-4px);
+}
+.zone-card h5 {
+  font-size: 18px;
+  color: #2f7f79;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+.zone-card li {
+  font-size: 15px;
+  color: #444;
+}
+
+/* 시설 카드 */
+.facility-scroll {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.facility-card {
+  background: #fff;
+  border-radius: 14px;
+  flex: 1 1 calc(33.333% - 12px);
+  max-width: calc(33.333% - 12px);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s ease;
+}
+.facility-card:hover {
+  transform: translateY(-6px);
+}
+.facility-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.facility-info {
+  padding: 5px;
+}
+.facility-info h3 {
+  font-size: 18px;
+  color: #ee7500;
+  margin-bottom: 8px;
+  font-weight: 700;
+  border-bottom: 2px solid #ffb972;
+  padding-bottom: 4px;
+}
+.facility-info h4 {
+  font-size: 18px;
+  color: #ee7500;
+  margin-bottom: 8px;
+  font-weight: 700;
+  border-bottom: 2px solid #ffb972;
+  padding-bottom: 4px;
+}
+.facility-info p {
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: #555;
+}
+.facility-info2 {
+  font-size: 13px;
+  color: #777;
+}
+
+/* -------------------- */
+/* 반응형: 태블릿 (768px 이하) */
+/* -------------------- */
+@media screen and (max-width: 768px) {
+  .resom-container {
+    width: 95vw;
+    height: 92vh;
+    padding: 15px;
+    margin-top: 50px;
+  }
+
+  .category-buttons {
+    gap: 8px;
+    height: auto;
+    flex-wrap: wrap;
+  }
+  .category-buttons button {
+    font-size: 18px;
+    min-width: 40%;
+    padding: 10px 0;
+  }
+
+  .sub-buttons {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .sub-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .zone-list {
+    gap: 12px;
+  }
+  .zone-card {
+    flex: 1 1 calc(50% - 12px);
+    padding: 12px;
+  }
+
+  .facility-scroll {
+    gap: 12px;
+  }
+  .facility-card {
+    flex: 1 1 calc(50% - 12px);
+    max-width: calc(50% - 12px);
+  }
+}
+
+/* -------------------- */
+/* 반응형: 모바일 (480px 이하) */
+/* -------------------- */
+@media screen and (max-width: 480px) {
+  body {
+    height: auto;
+    overflow-y: auto;
+  }
+
+  .home-button {
+    top: 5px;
+    left: 15px;
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+
+  .resom-container {
+    width: 100vw;
+    height: auto;
+    padding: 10px;
+    margin-top: 40px;
+  }
+
+  .category-buttons {
+    flex-direction: column;
+    height: auto;
+    gap: 6px;
+  }
+  .category-buttons button {
+    min-width: 100%;
+    font-size: 16px;
+    padding: 8px 0;
+  }
+
+  .sub-buttons {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .sub-btn {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px 0;
+  }
+
+  .category-content {
+    height: auto;
+    padding: 5px;
+  }
+
+  .zone-list {
+    gap: 8px;
+  }
+  .zone-card {
+    flex: 1 1 100%;
+    padding: 10px;
+  }
+
+  .facility-scroll {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .facility-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .facility-image {
+    height: 120px;
+  }
+
+  #subContent h3 {
+    font-size: 20px;
+  }
+  #subContent h4 {
+    font-size: 16px;
+  }
+}
+
+/* -------------------- */
+/* 반응형: 모바일 (480px 이하) */
+/* -------------------- */
+@media screen and (max-width: 480px) {
+  body {
+    height: auto;
+    overflow-y: auto;
+  }
+
+  .home-button {
+    top: 5px;
+    left: 15px;
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+
+  .resom-container {
+    width: 100vw;
+    height: auto;
+    padding: 10px;
+    margin-top: 40px;
+  }
+
+  .category-buttons {
+    flex-direction: column;
+    height: auto;
+    gap: 6px;
+  }
+  .category-buttons button {
+    min-width: 100%;
+    font-size: 16px;
+    padding: 8px 0;
+  }
+
+  .sub-buttons {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .sub-btn {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px 0;
+  }
+
+  .category-content {
+    height: auto;
+    padding: 5px;
+  }
+
+  .zone-list {
+    gap: 8px;
+  }
+  .zone-card {
+    flex: 1 1 100%;
+    padding: 10px;
+  }
+
+  .facility-scroll {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .facility-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .facility-image {
+    height: 120px;
+  }
+
+  #subContent h3 {
+    font-size: 20px;
+  }
+  #subContent h4 {
+    font-size: 16px;
+  }
+}

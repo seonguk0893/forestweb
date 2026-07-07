@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>리솜 리조트 컨텐츠 추천 플랫폼</title>
+    <link rel="icon" href="static/images/favicon.ico" />
+    <link rel="stylesheet" href="static/css/index.css" />
+    <link rel="manifest" href="/static/manifest.json" />
+    <meta name="theme-color" content="#009b68" />
+    <link
+      rel="apple-touch-icon"
+      href="/static/images/icons/apple-touch-icon.png"
+    />
+  </head>
+  <body>
+    <div class="overlay"></div>
+    <div class="main-container">
+      <div class="menu-buttons">
+        <button class="menu-btn" onclick="location.href='/resom'">
+          <img src="static/images/button1.png" />
+          <span class="menu-text">리솜 리조트 시설 안내</span>
+        </button>
+
+        <button class="menu-btn" onclick="location.href='/survey'">
+          <img src="static/images/button2.png" />
+          <span class="menu-text">맞춤형 리조트 시설 추천</span>
+        </button>
+
+        <button class="menu-btn" onclick="location.href='/kids'">
+          <img src="static/images/button3.png" />
+          <span class="menu-text">키즈 콘텐츠</span>
+        </button>
+
+        <button class="menu-btn" onclick="location.href='/hoban'">
+          <img src="static/images/button4.png" />
+          <span class="menu-text">리솜 리조트 소식</span>
+        </button>
+      </div>
+    </div>
+    <div class="footer-buttons">
+      <button class="map-btn">단지 안내</button>
+      <button class="event-btn" id="eventBtn">이벤트 한눈에 보기</button>
+    </div>
+
+    <div id="map-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-button" id="closeMapModal">&times;</span>
+        <img src="static/images/map.jpg" alt="단지 안내도" />
+      </div>
+    </div>
+
+    <div id="eventModal" class="modal">
+      <div class="modal-content">
+        <h1 class="event-h1">이미지를 클릭하면 상세페이지로 이동합니다</h1>
+        <span class="close-button" id="closeEventModal">&times;</span>
+        <div id="eventList" class="event-list"></div>
+      </div>
+    </div>
+
+    <script src="static/js/index.js"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker
+          .register("/static/service-worker.js")
+          .then((registration) => {
+            console.log(
+              "Service Worker registered with scope:",
+              registration.scope
+            );
+          })
+          .catch((error) => {
+            console.log("Service Worker registration failed:", error);
+          });
+      }
+    </script>
+  </body>
+</html>
